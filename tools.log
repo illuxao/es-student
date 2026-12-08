@@ -1,0 +1,10 @@
+git version 2.56.0.windows.1
+cmake version 4.5.1
+GNU Make 3.81
+arm-none-eabi-gcc.exe (Arm GNU Toolchain 15.3.Rel1 (Build arm-15.149)) 15.3.1 20260627
+picotool v2.3.0 (Windows, GNU-16.1.0, Release)
+pico-sdk 2.3.0
+code 1.147.0
+Python 3.12.10
+PICO_SDK_PATH=C:\Users\LOQ\OneDrive\Документы\ChatGPT\Встраиваемые системы\pico-sdk
+submodules 0
