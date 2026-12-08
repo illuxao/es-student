@@ -1,7 +1,7 @@
 #include "pico/stdlib.h"
 #include "hardware/gpio.h"
 
-#if defined(PICO_CYW43_SUPPORTED) && PICO_CYW43_SUPPORTED
+#ifdef CYW43_WL_GPIO_LED_PIN
 #include "pico/cyw43_arch.h"
 #else
 const uint LED_PIN = 25;
@@ -9,7 +9,7 @@ const uint LED_PIN = 25;
 
 int main(void)
 {
-#if defined(PICO_CYW43_SUPPORTED) && PICO_CYW43_SUPPORTED
+#ifdef CYW43_WL_GPIO_LED_PIN
     if (cyw43_arch_init() != 0) {
         return 1;
     }
@@ -19,13 +19,13 @@ int main(void)
 #endif
 
     while (1) {
-#if defined(PICO_CYW43_SUPPORTED) && PICO_CYW43_SUPPORTED
+#ifdef CYW43_WL_GPIO_LED_PIN
         cyw43_arch_gpio_put(CYW43_WL_GPIO_LED_PIN, 1);
 #else
         gpio_put(LED_PIN, 1);
 #endif
         sleep_ms(250);
-#if defined(PICO_CYW43_SUPPORTED) && PICO_CYW43_SUPPORTED
+#ifdef CYW43_WL_GPIO_LED_PIN
         cyw43_arch_gpio_put(CYW43_WL_GPIO_LED_PIN, 0);
 #else
         gpio_put(LED_PIN, 0);
