@@ -1,0 +1,33 @@
+задание: 2.2.1
+проект: 221-command-time
+устройство: 2e8a:000a
+серийный номер: E66480454F3D9B31
+порт: COM5
+начало: 2026-12-10T16:04:33
+   0.000 --> clk_info
+   0.000 <-- clk_info
+   0.000 <-- clock       configured kHz measured kHz
+   0.000 <-- clk_ref 12000 12001
+   0.000 <-- clk_sys 125000 125000
+   0.000 <-- clk_peri 125000 125000
+   0.000 <-- clk_usb 48000 48000
+   0.000 <-- clk_adc 48000 48000
+   0.015 <-- rosc - 5418
+   0.078 <-- inf blink:54 led off
+   0.578 <-- inf blink:54 led on
+   1.078 <-- inf blink:54 led off
+   1.578 <-- inf blink:54 led on
+   2.094 <-- inf blink:54 led off
+   2.094 --> info
+   2.094 <-- info
+   2.094 <-- pico-sdk: 2.3.0
+   2.094 <-- project: 221-command-time
+   2.094 <-- repo: https://github.com/illuxao/es-student
+   2.094 <-- board: pico_w
+   2.094 <-- serial: E66480454F3D9B31
+   2.094 <-- chip: manufacturer 0x927, part 0x0002, revision 2
+   2.578 <-- inf blink:54 led on
+   3.078 <-- inf blink:54 led off
+   3.594 <-- inf blink:54 led on
+   4.078 <-- inf blink:54 led off
+итог: отправлено команд 2, принято строк 24
