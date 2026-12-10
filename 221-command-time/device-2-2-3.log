@@ -1,0 +1,23 @@
+задание: 2.2.3
+проект: 221-command-time
+устройство: 2e8a:000a
+серийный номер: E66480454F3D9B31
+порт: COM5
+начало: 2026-12-10T16:12:43
+   0.000 --> calc_pi
+   0.000 <-- calc_pi
+   1.047 --> uptime
+   4.656 <-- pi: 3.14159165
+   4.672 <-- time: 4666 ms
+   4.672 <-- inf blink:54 led off
+   4.672 <-- uptime
+   4.687 <-- uptime: 519589 ms
+   5.172 <-- inf blink:54 led on
+   5.672 <-- inf blink:54 led off
+   6.172 <-- inf blink:54 led on
+   6.656 <-- inf blink:54 led off
+   7.172 <-- inf blink:54 led on
+   7.672 <-- inf blink:54 led off
+   8.172 <-- inf blink:54 led on
+   8.672 <-- inf blink:54 led off
+итог: отправлено команд 2, принято строк 14
