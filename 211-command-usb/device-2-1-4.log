@@ -1,0 +1,70 @@
+задание: 2.1.4
+проект: 211-command-usb
+устройство: 2e8a:000a
+серийный номер: E66480454F3D9B31
+порт: COM5
+начало: 2026-12-10T15:27:58
+   0.000 --> fw_info
+   0.000 <-- fw_info
+   0.015 <-- object          address     value
+   0.015 <-- main            0x1000067d 0xb5f0
+   0.015 <-- fw_info         0x10000281 0xb5f0
+   0.015 <-- commands        0x10007850
+   0.015 <-- - enable        0x10000655
+   0.031 <-- - disable       0x1000062d
+   0.031 <-- - info          0x10000625
+   0.031 <-- - version       0x1000061d
+   0.031 <-- - ping          0x1000060d
+   0.031 <-- - mem_info      0x10000605
+   0.047 <-- - fw_info       0x100005fd
+   0.047 <-- - dev_info      0x100005f5
+   0.047 <-- - boot_info     0x100005ed
+   0.062 <-- DEVICE_PROJECT  0x1000714c 211-command-usb
+   0.062 <-- DEVICE_BOARD    0x10007178 pico_w
+   0.062 <-- data_variable   0x20000f40 101
+   0.062 <-- bss_variable    0x20001e24 1
+   0.078 <-- stack_variable  0x20041f74 1946
+   0.078 <-- heap_variable   0x20002428 1951
+   2.140 --> fw_info
+   2.140 <-- fw_info
+   2.140 <-- object          address     value
+   2.140 <-- main            0x1000067d 0xb5f0
+   2.140 <-- fw_info         0x10000281 0xb5f0
+   2.140 <-- commands        0x10007850
+   2.156 <-- - enable        0x10000655
+   2.156 <-- - disable       0x1000062d
+   2.156 <-- - info          0x10000625
+   2.156 <-- - version       0x1000061d
+   2.156 <-- - ping          0x1000060d
+   2.156 <-- - mem_info      0x10000605
+   2.156 <-- - fw_info       0x100005fd
+   2.172 <-- - dev_info      0x100005f5
+   2.172 <-- - boot_info     0x100005ed
+   2.172 <-- DEVICE_PROJECT  0x1000714c 211-command-usb
+   2.172 <-- DEVICE_BOARD    0x10007178 pico_w
+   2.172 <-- data_variable   0x20000f40 102
+   2.172 <-- bss_variable    0x20001e24 2
+   2.172 <-- stack_variable  0x20041f74 1946
+   2.187 <-- heap_variable   0x20002428 1951
+   4.219 --> fw_info
+   4.219 <-- fw_info
+   4.219 <-- object          address     value
+   4.219 <-- main            0x1000067d 0xb5f0
+   4.219 <-- fw_info         0x10000281 0xb5f0
+   4.234 <-- commands        0x10007850
+   4.234 <-- - enable        0x10000655
+   4.234 <-- - disable       0x1000062d
+   4.234 <-- - info          0x10000625
+   4.234 <-- - version       0x1000061d
+   4.234 <-- - ping          0x1000060d
+   4.234 <-- - mem_info      0x10000605
+   4.234 <-- - fw_info       0x100005fd
+   4.250 <-- - dev_info      0x100005f5
+   4.250 <-- - boot_info     0x100005ed
+   4.250 <-- DEVICE_PROJECT  0x1000714c 211-command-usb
+   4.250 <-- DEVICE_BOARD    0x10007178 pico_w
+   4.250 <-- data_variable   0x20000f40 103
+   4.265 <-- bss_variable    0x20001e24 3
+   4.265 <-- stack_variable  0x20041f74 1946
+   4.265 <-- heap_variable   0x20002428 1951
+итог: отправлено команд 3, принято строк 60
