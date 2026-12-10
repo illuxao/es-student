@@ -1,0 +1,24 @@
+задание: 2.1.1
+проект: 211-command-usb
+устройство: 2e8a:000a
+серийный номер: E66480454F3D9B31
+порт: COM5
+начало: 2026-12-10T15:18:20
+   0.000 --> enable
+   0.000 <-- enable
+   0.000 <-- inf cmd_enable:14 led on
+   2.032 --> disable
+   2.032 <-- disable
+   2.032 <-- inf cmd_disable:15 led off
+   4.063 --> info
+   4.063 <-- info
+   4.063 <-- pico-sdk: 2.3.0
+   4.063 <-- project: 211-command-usb
+   4.078 <-- repo: https://github.com/illuxao/es-student
+   4.078 <-- board: pico_w
+   4.094 <-- serial: E66480454F3D9B31
+   4.094 <-- chip: manufacturer 0x927, part 0x0002, revision 2
+   6.141 --> nosuchcommand
+   6.141 <-- nosuchcommand
+   6.141 <-- err handle_command:45 unknown command: nosuchcommand
+итог: отправлено команд 4, принято строк 13
