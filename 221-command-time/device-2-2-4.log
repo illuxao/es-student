@@ -1,0 +1,55 @@
+задание: 2.2.4
+проект: 221-command-time
+устройство: 2e8a:000a
+серийный номер: E66480454F3D9B31
+порт: COM5
+начало: 2026-12-10T16:16:18
+   0.000 --> main_time_reset
+   0.000 <-- main_time_reset
+   0.000 <-- max reset
+   0.453 <-- inf blink:54 led off
+   0.953 <-- inf blink:54 led on
+   1.437 <-- inf blink:54 led off
+   1.953 <-- inf blink:54 led on
+   2.156 --> main_time_exec
+   2.156 <-- main_time_exec
+   2.156 <-- iteration avg 2.51 us, max 152 us
+   2.453 <-- inf blink:54 led off
+   2.953 <-- inf blink:54 led on
+   3.156 --> calc_pi
+   3.156 <-- calc_pi
+   7.828 <-- pi: 3.14159165
+   7.828 <-- time: 4666 ms
+   7.828 <-- inf blink:54 led off
+   8.328 <-- inf blink:54 led on
+   8.828 <-- inf blink:54 led off
+   9.250 --> main_time_exec
+   9.250 <-- main_time_exec
+   9.250 <-- iteration avg 5.67 us, max 4666985 us
+   9.328 <-- inf blink:54 led on
+   9.828 <-- inf blink:54 led off
+  10.328 <-- inf blink:54 led on
+  10.828 <-- inf blink:54 led off
+  11.328 <-- inf blink:54 led on
+  11.812 <-- inf blink:54 led off
+  12.328 <-- inf blink:54 led on
+  12.812 <-- inf blink:54 led off
+  13.328 <-- inf blink:54 led on
+  13.828 <-- inf blink:54 led off
+  14.328 <-- inf blink:54 led on
+  14.328 --> main_time_exec
+  14.328 <-- main_time_exec
+  14.328 <-- iteration avg 2.64 us, max 4666985 us
+  14.812 <-- inf blink:54 led off
+  15.328 <-- inf blink:54 led on
+  15.328 --> main_time_reset
+  15.328 <-- main_time_reset
+  15.328 <-- max reset
+  15.812 <-- inf blink:54 led off
+  16.328 <-- inf blink:54 led on
+  16.328 --> main_time_exec
+  16.328 <-- main_time_exec
+  16.328 <-- iteration avg 2.59 us, max 128 us
+  16.828 <-- inf blink:54 led off
+  17.328 <-- inf blink:54 led on
+итог: отправлено команд 7, принято строк 41
