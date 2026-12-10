@@ -1,0 +1,109 @@
+задание: 2.2.5
+проект: 221-command-time
+устройство: 2e8a:000a
+серийный номер: E66480454F3D9B31
+порт: COM5
+начало: 2026-12-10T17:09:12
+   0.000 --> clk_info
+   0.000 <-- clk_info
+   0.016 <-- clock       configured kHz measured kHz
+   0.016 <-- clk_ref 12000 12001
+   0.016 <-- clk_sys 125000 125000
+   0.016 <-- clk_peri 125000 125000
+   0.016 <-- clk_usb 48000 48000
+   0.016 <-- clk_adc 48000 48000
+   0.016 <-- rosc - 5409
+   0.344 <-- inf blink:54 led on
+   0.844 <-- inf blink:54 led off
+   1.063 --> main_time_reset
+   1.063 <-- main_time_reset
+   1.063 <-- max reset
+   1.344 <-- inf blink:54 led on
+   1.844 <-- inf blink:54 led off
+   2.344 <-- inf blink:54 led on
+   2.844 <-- inf blink:54 led off
+   3.250 --> main_time_exec
+   3.250 <-- main_time_exec
+   3.250 <-- iteration avg 2.54 us, max 138 us
+   3.344 <-- inf blink:54 led on
+   3.844 <-- inf blink:54 led off
+   4.266 --> calc_pi
+   4.266 <-- calc_pi
+   8.922 <-- pi: 3.14159165
+   8.922 <-- time: 4666 ms
+   8.922 <-- inf blink:54 led on
+   9.422 <-- inf blink:54 led off
+   9.922 <-- inf blink:54 led on
+  10.328 --> clk_sys_low
+  10.328 <-- clk_sys_low
+  10.328 <-- inf clk_sys_set:24 clk_sys 62500 kHz
+  10.422 <-- inf blink:54 led off
+  10.922 <-- inf blink:54 led on
+  11.344 --> clk_info
+  11.344 <-- clk_info
+  11.344 <-- clock       configured kHz measured kHz
+  11.344 <-- clk_ref 12000 12001
+  11.344 <-- clk_sys 62500 62500
+  11.344 <-- clk_peri 48000 48000
+  11.344 <-- clk_usb 48000 48000
+  11.344 <-- clk_adc 48000 48000
+  11.344 <-- rosc - 5420
+  11.422 <-- inf blink:54 led off
+  11.922 <-- inf blink:54 led on
+  12.344 --> uptime
+  12.344 <-- uptime
+  12.360 <-- uptime: 102508 ms
+  12.422 <-- inf blink:54 led off
+  12.922 <-- inf blink:54 led on
+  13.422 <-- inf blink:54 led off
+  13.922 <-- inf blink:54 led on
+  14.344 --> uptime
+  14.344 <-- uptime
+  14.344 <-- uptime: 104495 ms
+  14.422 <-- inf blink:54 led off
+  14.922 <-- inf blink:54 led on
+  15.422 <-- inf blink:54 led off
+  15.422 --> main_time_reset
+  15.422 <-- main_time_reset
+  15.438 <-- max reset
+  15.922 <-- inf blink:54 led on
+  16.422 <-- inf blink:54 led off
+  16.922 <-- inf blink:54 led on
+  17.422 <-- inf blink:54 led off
+  17.422 --> main_time_exec
+  17.422 <-- main_time_exec
+  17.438 <-- iteration avg 5.18 us, max 248 us
+  17.922 <-- inf blink:54 led on
+  18.422 <-- inf blink:54 led off
+  18.422 --> calc_pi
+  18.422 <-- calc_pi
+  27.766 <-- pi: 3.14159165
+  27.766 <-- time: 9333 ms
+  27.766 <-- inf blink:54 led on
+  28.266 <-- inf blink:54 led off
+  28.766 <-- inf blink:54 led on
+  29.266 <-- inf blink:54 led off
+  29.469 --> clk_sys_default
+  29.469 <-- clk_sys_default
+  29.469 <-- inf clk_sys_set:24 clk_sys 125000 kHz
+  29.766 <-- inf blink:54 led on
+  30.266 <-- inf blink:54 led off
+  30.485 --> clk_info
+  30.485 <-- clk_info
+  30.485 <-- clock       configured kHz measured kHz
+  30.485 <-- clk_ref 12000 12001
+  30.485 <-- clk_sys 125000 125000
+  30.485 <-- clk_peri 48000 48000
+  30.485 <-- clk_usb 48000 48000
+  30.485 <-- clk_adc 48000 48000
+  30.485 <-- rosc - 5418
+  30.766 <-- inf blink:54 led on
+  31.266 <-- inf blink:54 led off
+  31.485 --> calc_pi
+  31.485 <-- calc_pi
+  36.141 <-- pi: 3.14159165
+  36.141 <-- time: 4666 ms
+  36.157 <-- inf blink:54 led on
+  36.641 <-- inf blink:54 led off
+  37.141 <-- inf blink:54 led on
+итог: отправлено команд 14, принято строк 88
