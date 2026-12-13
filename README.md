@@ -14,3 +14,4 @@
 [![3.1.2 Измерение температуры](https://github.com/illuxao/es-student/actions/workflows/check-3-1-2.yml/badge.svg)](https://github.com/illuxao/es-student/actions/workflows/check-3-1-2.yml)
 [![3.1.3 Телеметрия измерений](https://github.com/illuxao/es-student/actions/workflows/check-3-1-3.yml/badge.svg)](https://github.com/illuxao/es-student/actions/workflows/check-3-1-3.yml)
 [![3.1.4 Сбор телеметрии](https://github.com/illuxao/es-student/actions/workflows/check-3-1-4.yml/badge.svg)](https://github.com/illuxao/es-student/actions/workflows/check-3-1-4.yml)
+[![3.1.5 Исследование RC-цепи](https://github.com/illuxao/es-student/actions/workflows/check-3-1-5.yml/badge.svg)](https://github.com/illuxao/es-student/actions/workflows/check-3-1-5.yml)
