@@ -11,3 +11,4 @@
 Локально собраны прошивки для Pico и Pico W; tools.log содержит фактические версии инструментов. Запуск на физической плате и зачёт в кабинете пока не подтверждены.
 
 [![3.1.1 Измерение напряжения](https://github.com/illuxao/es-student/actions/workflows/check-3-1-1.yml/badge.svg)](https://github.com/illuxao/es-student/actions/workflows/check-3-1-1.yml)
+[![3.1.2 Измерение температуры](https://github.com/illuxao/es-student/actions/workflows/check-3-1-2.yml/badge.svg)](https://github.com/illuxao/es-student/actions/workflows/check-3-1-2.yml)

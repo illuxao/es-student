@@ -1,0 +1,50 @@
+задание: 3.1.2
+проект: 311-adc
+устройство: 2e8a:000a
+серийный номер: E66480454F3D9B31
+порт: COM5
+начало: 2026-12-13T12:53:17
+   0.000 --> 
+   0.547 --> help
+   0.547 <-- help
+   0.547 <-- help             list of commands
+   0.547 <-- info             info
+   0.547 <-- uptime           uptime
+   0.547 <-- led_enable       led enable
+   0.547 <-- led_disable      led disable
+   0.547 <-- led_blink        led blink
+   0.547 <-- led_period       led period
+   0.547 <-- button           button
+   0.610 <-- pi_start         pi start
+   0.610 <-- pi               pi
+   0.610 <-- profiling        profiling
+   0.610 <-- profiling_reset  profiling reset
+   0.610 <-- get_voltage      get voltage
+   0.610 <-- get_temp         get temp
+   0.610 <-- tm_start         tm start
+   0.610 <-- tm_stop          tm stop
+   0.610 <-- charge_on        charge on
+   0.610 <-- charge_off       charge off
+   1.594 --> info
+   1.657 <-- info
+   1.657 <-- name: es-adc
+   1.657 <-- version: 1.0.0
+   1.657 <-- project: 311-adc
+   1.657 <-- repo: https://github.com/illuxao/es-student
+   1.657 <-- board: pico_w
+   1.657 <-- serial: E66480454F3D9B31
+   1.657 <-- chip: manufacturer 0x927, part 0x0002, revision 2
+   1.657 <-- pico-sdk: 2.3.0
+   2.625 --> get_temp
+   2.688 <-- get_temp
+   2.688 <-- temp: 23.9 C
+   3.672 --> get_temp
+   3.735 <-- get_temp
+   3.735 <-- temp: 26.7 C
+   4.704 --> get_temp
+   4.766 <-- get_temp
+   4.766 <-- temp: 26.7 C
+   5.750 --> get_voltage
+   5.813 <-- get_voltage
+   5.813 <-- voltage: 0.458 V
+итог: отправлено кадров 7, принято строк 36
