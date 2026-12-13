@@ -9,3 +9,5 @@
 Файлы `.github/workflows` подключают официальные проверки 1.1.1–1.1.5. Для передачи результатов в кабинет требуется секрет репозитория `ES_ACCOUNT_SECRET`.
 
 Локально собраны прошивки для Pico и Pico W; tools.log содержит фактические версии инструментов. Запуск на физической плате и зачёт в кабинете пока не подтверждены.
+
+[![3.1.1 Измерение напряжения](https://github.com/illuxao/es-student/actions/workflows/check-3-1-1.yml/badge.svg)](https://github.com/illuxao/es-student/actions/workflows/check-3-1-1.yml)
